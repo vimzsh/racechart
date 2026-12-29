@@ -86,7 +86,7 @@ export const NEGATIVE_VALUES = "negative values found — bar chart races expect
 export function loadDataset(path: string, inline?: readonly unknown[]): { dataset: Dataset; report: ValidationReport } {
   const abs = resolve(path);
   if (!inline && !existsSync(abs)) {
-    throw new RaceError(`file not found: ${abs}`, "Pass a path to a CSV or JSON file, or run `racechart new <dir>` to scaffold one.");
+    throw new RaceError(`file not found: ${abs}`, "Pass a path to a CSV or JSON file, for example examples/bikes.csv.");
   }
   const text = inline ? "" : readFileSync(abs, "utf8");
   const ext = extname(abs).toLowerCase();

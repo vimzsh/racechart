@@ -422,7 +422,7 @@ function readThemeFile(path: string, name: string, local: boolean): Partial<Them
   } catch (e) {
     throw new RaceError(
       `theme '${name}' is not valid JSON: ${term((e as Error).message)}`,
-      local ? `Fix or delete ./themes/${name}.json — without it the name is a built-in again (or free for a new theme).` : "Reinstall the racechart package: npm install -g .",
+      local ? `Fix or delete ./themes/${name}.json — without it the name is a built-in again (or free for a new theme).` : "Restore the theme file from the repository or use themes/neutral.json as a starting point.",
     );
   }
   return checkedTheme(raw, name);
