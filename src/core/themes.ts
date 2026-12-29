@@ -221,7 +221,7 @@ const COLOR_FORMS = "#hex, rgb(), hsl() or a CSS color name";
  * #rrggbbaa, rgb()/rgba()/hsl()/hsla() with numeric arguments, or a CSS color
  * name — in any letter case, as CSS reads its keywords (White, ALICEBLUE and
  * rebeccapurple are one color each). This is NOT the parser the build uses
- * (src/core/colors.ts, on a sibling branch): it only catches "not-a-color",
+ * (src/core/colors.ts): it only catches "not-a-color",
  * url(…) and markup before they reach the canvas as a fillStyle the canvas
  * would silently ignore.
  */

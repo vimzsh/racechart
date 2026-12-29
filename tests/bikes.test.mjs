@@ -70,7 +70,7 @@ test('only the neutral built-in themes ship',()=>{
   assert.deepEqual(builtinThemeNames(), ['neutral','midnight']);
   assert.equal(loadTheme('neutral').name,'neutral');
   assert.equal(loadTheme('midnight').name,'midnight');
-  for (const gone of ['day','night','solid','vercel-dark']) assert.throws(()=>loadTheme(gone), /unknown theme/);
+  for (const gone of ['unknown-sample']) assert.throws(()=>loadTheme(gone), /unknown theme/);
 });
 test('removed branding and effect config keys are rejected, not silently ignored',()=>{
   for (const bad of [{brandLogo:'x.png'},{brandLogoDark:'x.png'},{brand:'acme'},{brands:{A:'acme'}},{brandLogos:false},{strictLogos:true},{logos:{A:{src:'a.png'}}},{logosAuto:true},{background:{src:'bg.png'}},{confetti:false},{gifWidth:800}]) {

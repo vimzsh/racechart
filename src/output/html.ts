@@ -8,8 +8,11 @@ function readAsset(rel: string): string {
 }
 
 /** Safe JSON embedding inside a <script> tag. */
-export function embedJSON(value: unknown): string {
-  return JSON.stringify(value, null, 0)
+export function embedJSON<T extends RaceData>(data: T): string {
+  // Diagnostics and local font paths are not part of a shareable chart.
+  const { warnings, theme, ...chart } = data;
+  const { fontFiles, ...style } = theme as Record<string, unknown>;
+  return JSON.stringify({ ...chart, theme: style }, null, 0)
     .replace(/</g, "\\u003c")
     .replace(/\u2028/g, "\\u2028")
     .replace(/\u2029/g, "\\u2029");

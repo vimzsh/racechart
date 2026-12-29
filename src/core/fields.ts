@@ -115,10 +115,10 @@ export const FIELDS = [
     key: "colors", doc: "presentation",
     shape: { kind: "map", item: "string" },
     description: "per-series color override",
-    more: '`{"Google": "#4285f4"}`',
+    more: '`{"Harbor": "#4285f4"}`',
     docDefault: "auto palette",
     invalid: "must be an object mapping series name to color",
-    hint: 'e.g. {"Google": "#4285f4"}',
+    hint: 'e.g. {"Harbor": "#4285f4"}',
   },
   {
     key: "highlight", flag: "highlight", type: "string", arg: "names", doc: "presentation",

@@ -283,10 +283,10 @@
     var nameSize = 32 * U, valSize = 32 * U;
     var rankW = theme.showRanks ? 58 * U : 0;
     var gap = 22 * U;
-    var nameX = margin + rankW + gap + 22 * U;
+    var nameX = margin + rankW + gap + 34 * U;
     var nameW = 0;
     rows.forEach(function (r) { nameW = Math.max(nameW, measure(r.name, nameSize, 600, fontSans)); });
-    var colW = (innerW - rankW - nameW - gap * 3 - 44 * U) / 3;
+    var colW = (innerW - rankW - nameW - gap * 3 - 50 * U) / 3;
     var cStart = nameX + nameW + gap;
     var e1 = cStart + colW, e2 = e1 + colW, e3 = e2 + colW;
     var hy = chartTop + rowH * 0.62;

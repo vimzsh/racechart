@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { isRaceError, term } from './core/errors.js';
 import { parseArgs } from 'node:util';
 import { resolve, dirname } from 'node:path';
 import { mkdtempSync, renameSync, rmSync } from 'node:fs';
@@ -43,4 +44,8 @@ async function main() {
     return code;
   } finally { rmSync(dir,{recursive:true,force:true}); }
 }
-main().then(code => {process.exitCode=code;}).catch(err=>{console.error(err.message);process.exitCode=1;});
+main().then(code => {process.exitCode=code;}).catch(err => {
+  console.error(term(err.message));
+  if (isRaceError(err) && err.hint) console.error(term(err.hint));
+  process.exitCode = 1;
+});

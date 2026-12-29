@@ -85,13 +85,6 @@ export async function buildRace(dataPath: string, cfg: RaceConfig, options: Buil
     ...(highlighted.has(s.name) ? { highlight: true } : {}),
   }));
 
-  // ---- title defaults from filename
-  const stem = basename(file).replace(/\.(csv|json|tsv)$/i, "");
-  const humanized = stem
-    .replace(/[_-]+/g, " ")
-    .replace(/\b\w/g, (c) => c.toUpperCase())
-    .trim();
-
   const cfgFps = Math.max(1, Math.min(120, cfg.fps ?? 30));
   let cfgDuration = dataset.staticMode ? 0 : Math.max(1, cfg.duration ?? 30);
   // keep duration within the timeline's hard frame cap
@@ -128,7 +121,7 @@ export async function buildRace(dataPath: string, cfg: RaceConfig, options: Buil
   // rows the parser dropped lead the list: they are the one warning a reader must
   // not miss, and the terminal report prints only the first 8
   const warnings = [
-    ...skippedDataWarning(report.errors, rows ? undefined : file),
+    ...skippedDataWarning(report.errors, rows ? undefined : basename(file)),
     ...report.warnings.filter((w) => !(chart && w === NEGATIVE_VALUES)),
     ...timelineWarnings,
     ...colorWarnings,
@@ -138,7 +131,7 @@ export async function buildRace(dataPath: string, cfg: RaceConfig, options: Buil
   const data: RaceData = {
     version: 1,
     compositionId: (cfg.compositionId ?? "race").replace(/[^a-zA-Z0-9_-]/g, "") || "race",
-    title: cfg.title ?? humanized,
+    title: cfg.title ?? "Racechart",
     eyebrow: cfg.eyebrow ?? "",
     source: cfg.source ?? "",
     width,

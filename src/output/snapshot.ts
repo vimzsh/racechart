@@ -104,7 +104,7 @@ function discover(probe: Partial<ChromeProbe>): Discovery {
   const ctx = guarded(() => context(probe), null as ChromeProbe | null);
   if (ctx === null) return NOTHING;
 
-  // what the steps notice on the way, kept for the errors and `doctor` that report it
+  // what the steps notice on the way, kept for diagnostic messages
   const notes = { unrenderable: [] as Unrenderable[], ignored: null as string | null };
   const found = (chrome: string): Discovery => ({ chrome, unrenderable: [], ignored: null });
   const outcome = (chrome: string | null): Discovery => ({ chrome, unrenderable: notes.unrenderable, ignored: notes.ignored });
@@ -148,7 +148,7 @@ function context(probe: Partial<ChromeProbe>): ChromeProbe {
 /**
  * Step 1. The override is used exactly as the user wrote it, with nothing
  * second-guessed — as long as it is a file that can be started. Anything else
- * used to pass on existence alone: `doctor` printed ✓ next to a path that then
+ * used to pass on existence alone: discovery accepted a path that then
  * failed every render with the same unhelpful message. It is now passed over
  * for discovery, and the reason goes into `notes.ignored`.
  */
@@ -191,7 +191,7 @@ export function unrenderableShells(): readonly Unrenderable[] {
 
 /**
  * The RACECHART_CHROME / CHROME_PATH the last discovery had to pass over, and
- * why — for `doctor` to show. Without it a wrong path is invisible: discovery
+ * why. Without it a wrong path is invisible: discovery
  * finds another browser and prints ✓, or none and says "set RACECHART_CHROME",
  * which is exactly what the user did.
  */
