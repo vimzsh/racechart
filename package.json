@@ -1,0 +1,31 @@
+{
+  "name": "racechart-engine",
+  "version": "0.2.3",
+  "description": "Local CSV to PNG charts, tables, animated HTML and MP4 (neutral renderer).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "racechart-engine": "dist/cli.js",
+    "racechart": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "examples": "node examples/render.mjs"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "themes",
+    "examples",
+    "skills"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0"
+  },
+  "private": true
+}

@@ -1,0 +1,54 @@
+{
+  "name": "midnight",
+  "colors": {
+    "bg": "#101418",
+    "fg": "#f2f0e9",
+    "muted": "#9aa3ad",
+    "faint": "#232a31",
+    "dim": "#cfd3d8"
+  },
+  "accent": "#ffb454",
+  "palette": [
+    "#ffb454",
+    "#4cc2ff",
+    "#7ee787",
+    "#ff7b72",
+    "#c792ff",
+    "#ffd33d",
+    "#39c5cf",
+    "#ff8fc4",
+    "#a3be8c",
+    "#d08770"
+  ],
+  "fontSans": "'Geist', 'Poppins', sans-serif",
+  "fontMono": "'Geist', 'Poppins', sans-serif",
+  "fontDisplay": "'Geist', 'Poppins', sans-serif",
+  "fontFiles": [
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-600.ttf",
+      "weight": 600
+    },
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-700.ttf",
+      "weight": 700
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Medium.ttf",
+      "weight": 500
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Bold.ttf",
+      "weight": 700
+    }
+  ],
+  "titleWeight": 600,
+  "dateWeight": 600,
+  "tracking": -0.045,
+  "barRadius": 100,
+  "showRanks": false,
+  "showGridlines": true
+}
