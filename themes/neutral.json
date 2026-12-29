@@ -1,0 +1,54 @@
+{
+  "name": "neutral",
+  "colors": {
+    "bg": "#faf8f2",
+    "fg": "#191817",
+    "muted": "#6f6a61",
+    "faint": "#e7e1d3",
+    "dim": "#45413b"
+  },
+  "accent": "#b3541e",
+  "palette": [
+    "#b3541e",
+    "#3f5e78",
+    "#7a8b3c",
+    "#8c3b4a",
+    "#a8823c",
+    "#5b7a8c",
+    "#6d5a7e",
+    "#946a3c",
+    "#5a6b52",
+    "#4e4a45"
+  ],
+  "fontSans": "'Geist', 'Poppins', sans-serif",
+  "fontMono": "'Geist', 'Poppins', sans-serif",
+  "fontDisplay": "'Geist', 'Poppins', sans-serif",
+  "fontFiles": [
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-600.ttf",
+      "weight": 600
+    },
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-700.ttf",
+      "weight": 700
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Medium.ttf",
+      "weight": 500
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Bold.ttf",
+      "weight": 700
+    }
+  ],
+  "titleWeight": 700,
+  "dateWeight": 700,
+  "tracking": -0.02,
+  "barRadius": 4,
+  "showRanks": true,
+  "showGridlines": false
+}

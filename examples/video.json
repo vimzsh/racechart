@@ -1,0 +1,14 @@
+{
+  "top": 6,
+  "source": "Racechart  /  Fictional bike network",
+  "counter": "off",
+  "valueFormat": "number",
+  "width": 1920,
+  "height": 1080,
+  "title": "The busiest bike routes",
+  "theme": "neutral",
+  "eyebrow": "Annual trips  /  Interpolated between years",
+  "duration": 13,
+  "hold": 1.5,
+  "fps": 30
+}
