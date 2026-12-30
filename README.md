@@ -60,9 +60,24 @@ date,name,value
 2015,Summit,5230
 ```
 
-Change `title`, `eyebrow` and `source` in a copy of the example config. Set `theme` to `neutral` or `midnight`, or copy `themes/neutral.json` to `themes/studio.json`, change its `name` to `studio`, edit the palette and set `"theme": "studio"` in your config. Keep colors out of the CSV: the renderer ignores a `color` column.
+Change `title`, `eyebrow` and `source` in a copy of the example config. Set `theme` to `neutral`, `midnight` or `signal`, or copy `themes/neutral.json` to `themes/studio.json`, change its `name` to `studio`, edit the palette and set `"theme": "studio"` in your config. Keep colors out of the CSV: the renderer ignores a `color` column.
 
 The optional [design skill](skills/racechart-design/SKILL.md) guides an assistant through choosing a visual style, rendering a small proof and checking it against your data before the full render.
+
+### Make it your own
+
+Point your agent at [racechart-personalize](skills/racechart-personalize/SKILL.md) with a brief like “I write a cycling newsletter. Can you show me a print version and something like the meters on a mixing desk?” Pick a proof and let the agent save the settings in your project. Another agent with the same skill can reuse those files. No service or account is involved.
+
+![Signal: bike routes as audio levels with a yellow leader](docs/signal.png)
+
+Try the meter style without an agent:
+
+```sh
+node dist/cli.js image examples/bikes.csv --config examples/signal.json --at 2015 -o signal.png
+node dist/cli.js video examples/bikes.csv --config examples/signal.json -o signal.mp4
+```
+
+In a theme, `meter: true` segments the track and marks the value with a white line (the theme foreground). `leaderAccent: true` gives the current leader the accent color. Neither changes the data or timing.
 
 ## Under the hood
 

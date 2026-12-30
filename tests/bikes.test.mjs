@@ -67,7 +67,7 @@ test('a color field in the data does not override the theme palette', async ()=>
   assert.ok(!withColor.series.some(s=>s.color==='#123456'));
 });
 test('only the neutral built-in themes ship',()=>{
-  assert.deepEqual(builtinThemeNames(), ['neutral','midnight']);
+  assert.deepEqual(builtinThemeNames(), ['neutral','midnight','signal']);
   assert.equal(loadTheme('neutral').name,'neutral');
   assert.equal(loadTheme('midnight').name,'midnight');
   for (const gone of ['unknown-sample']) assert.throws(()=>loadTheme(gone), /unknown theme/);

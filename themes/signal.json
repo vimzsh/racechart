@@ -1,0 +1,54 @@
+{
+  "name": "signal",
+  "colors": {
+    "bg": "#101125",
+    "fg": "#fff8e4",
+    "muted": "#a3afcb",
+    "faint": "#242842",
+    "dim": "#bbbbcb"
+  },
+  "accent": "#edff50",
+  "palette": [
+    "#ff7064",
+    "#45e1cd",
+    "#bc98ff",
+    "#ff9cc5",
+    "#ffaf49",
+    "#78afff",
+    "#69df99",
+    "#faf0cb"
+  ],
+  "fontSans": "'Geist', 'Poppins', sans-serif",
+  "fontMono": "monospace",
+  "fontDisplay": "'Poppins', sans-serif",
+  "fontFiles": [
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-600.ttf",
+      "weight": 600
+    },
+    {
+      "family": "Geist",
+      "file": "fonts/Geist-700.ttf",
+      "weight": 700
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Medium.ttf",
+      "weight": 500
+    },
+    {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Bold.ttf",
+      "weight": 700
+    }
+  ],
+  "titleWeight": 700,
+  "dateWeight": 700,
+  "tracking": -0.02,
+  "barRadius": 4,
+  "showRanks": true,
+  "showGridlines": false,
+  "leaderAccent": true,
+  "meter": true
+}

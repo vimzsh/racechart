@@ -258,6 +258,18 @@
         ctx.fillStyle = theme.leaderAccent && k === leader && theme.accent ? theme.accent : s.color;
         roundRect(barX, by, Math.max(radius * 2, barW * frac), barH, radius); ctx.fill();
       }
+      if (theme.meter && barW > 0) {
+        // Keep the fill continuous underneath. A thin playhead marks the exact value.
+        ctx.fillStyle = colors.bg;
+        var step = barW / 48;
+        for (var tick = 1; tick < 48; tick++) {
+          ctx.fillRect(barX + tick * step - step * 0.08, by, step * 0.16, barH);
+        }
+        if (frac > 0) {
+          ctx.fillStyle = colors.fg;
+          ctx.fillRect(barX + barW * frac - 2 * U, by - 4 * U, 4 * U, barH + 8 * U);
+        }
+      }
       text(fmt(v), W - margin, cy + valSize * 0.35, valSize, 600, fontSans, colors.fg, "right");
       ctx.restore();
     });

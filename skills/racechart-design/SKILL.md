@@ -9,6 +9,10 @@ description: >-
 
 # racechart-design - ask first, then render and verify
 
+For a recurring style, first use [racechart-personalize](../racechart-personalize/SKILL.md).
+If `.racechart/` in the user's project contains an approved profile, reuse its
+settings and skip questions already answered. Ask only for missing chart facts.
+
 One JSON config is one design. The renderer draws bars/tables from theme
 tokens only: there are no logos, images, characters or effects to configure,
 and the CSV never carries colors.
@@ -23,7 +27,7 @@ so the user can accept the whole set with one reply:
 2. **Message**: what should the viewer notice? (Leads the title.)
 3. **Output**: still PNG, two-moment table, scrubbable HTML, MP4 - or several?
 4. **Size**: `16:9`, `9:16` (vertical), `1:1`, `4:5`, or custom width/height?
-5. **Theme**: `neutral` (light default) or `midnight` (dark), or a custom
+5. **Theme**: `neutral` (light default) or `midnight` (dark), `signal` (audio meter), or a custom
    theme file - background mood, bar radius (square vs pill), ranks on/off,
    gridlines on/off, palette families?
 6. **Text**: title, eyebrow (unit/context line), source credit line.
@@ -54,7 +58,7 @@ Rules that keep the picture honest:
   rejected - remove them rather than leaving dead keys.
 - A custom theme is a JSON file in `./themes/<name>.json` (or copy one from
   `themes/`): `colors{bg,fg,muted,faint,dim}`, `palette`, `accent`, fonts,
-  `barRadius`, `showRanks`, `showGridlines`, weights. Unknown keys fail at
+  `barRadius`, `meter` (segmented bars), `showRanks`, `showGridlines`, weights. Unknown keys fail at
   load with the valid list.
 
 ```json
