@@ -20,6 +20,8 @@ export interface Theme {
   accent?: string;
   /** Paint the current leader (rank 0) with `accent` every frame. */
   leaderAccent?: boolean;
+  /** Segmented audio meter treatment for race bars. */
+  meter?: boolean;
   /** Display font stack for the title + date counter (falls back to fontSans). */
   fontDisplay?: string;
   /** Letter spacing of headlines and big numbers in em; smaller text gets half of it. */
@@ -156,6 +158,7 @@ const THEME_KEYS = {
   showGridlines: "boolean",
   accent: "string",
   leaderAccent: "boolean",
+  meter: "boolean",
   fontDisplay: "string",
   fontFiles: "fontFiles",
   tracking: "number",

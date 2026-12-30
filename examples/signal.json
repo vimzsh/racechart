@@ -1,0 +1,14 @@
+{
+  "top": 6,
+  "source": "Racechart  /  Fictional bike network",
+  "counter": "off",
+  "valueFormat": "number",
+  "width": 1280,
+  "height": 720,
+  "title": "Bike traffic",
+  "theme": "signal",
+  "eyebrow": "Channel 01   /   Trips per year",
+  "duration": 8,
+  "hold": 1,
+  "fps": 24
+}
