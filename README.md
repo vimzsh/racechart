@@ -1,4 +1,9 @@
-# Racechart
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <img src="banner-light.svg" alt="Racechart" width="100%">
+  </picture>
+</h1>
 
 Turn a CSV into a bar chart race, freeze the moment two rows swap places, or compare the first and last year in a table. Run everything locally. No account or API key required.
 
